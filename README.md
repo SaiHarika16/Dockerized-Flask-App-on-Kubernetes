@@ -1,0 +1,1 @@
+A simple Python Flask application containerized with Docker and deployed on Kubernetes to demonstrate the fundamentals of DevOps, including image building, container management, and basic orchestration using deployment and service YAML files.
